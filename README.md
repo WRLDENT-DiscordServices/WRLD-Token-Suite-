@@ -2,8 +2,6 @@
 
 > WRLD Token Suite is a documentation and management space for handling application tokens, user-defined entries, imports, exports, and secure local storage workflows.
 
-> This project is intended for authorized development, testing, and local token management only.
-
 ## Overview
 
 WRLD Token Suite is built to help organize and manage token-based data in a simple and structured way.
